@@ -87,4 +87,4 @@ Java 17 · Spring Boot 3.4 (Web, Security, Data JPA, Validation, Actuator) · Po
 
 ## Auteur
 
-**Oumar Bah Touré**, Software & AI Engineer : [Portfolio](https://www.bahoumartoure.com) · [GitHub](https://github.com/omarbahtoure)
+**Oumar Bah Touré**, Software & AI Engineer : [Portfolio](https://bahoumartoure.vercel.app) · [GitHub](https://github.com/omarbahtoure)
