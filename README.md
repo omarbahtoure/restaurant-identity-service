@@ -10,7 +10,7 @@ Ce service est extrait du monolithe du projet HubEats (PFA) dans le cadre de la 
 
 - Inscription et connexion avec validation des entrées (`jakarta.validation`)
 - Mots de passe hachés avec **BCrypt**
-- JWT signés en **RS256** (jjwt 0.12) — clé privée pour signer, clé publique partageable
+- JWT signés en **RS256** (jjwt 0.12) : clé privée pour signer, clé publique partageable
 - Filtre `JwtAuthenticationFilter` + contrôle d'accès par rôles : `CLIENT`, `STAFF`, `ADMIN`…
 - Erreurs normalisées (`GlobalExceptionHandler` → `ApiError`)
 - Schéma versionné avec **Flyway**, sondes **Actuator** (`/actuator/health`)
@@ -40,9 +40,9 @@ docs/adr/                         décisions d'architecture
 ```
 
 Décisions documentées :
-- [ADR 0001 — Greenfield à partir de la spécification](docs/adr/0001-greenfield-from-spec.md)
-- [ADR 0002 — JWT asymétrique RS256](docs/adr/0002-jwt-asymmetric-rs256.md)
-- [ADR 0003 — Database-per-Service](<docs/adr/0003 — Database-per-Service.md>)
+- [ADR 0001 : Greenfield à partir de la spécification](docs/adr/0001-greenfield-from-spec.md)
+- [ADR 0002 : JWT asymétrique RS256](docs/adr/0002-jwt-asymmetric-rs256.md)
+- [ADR 0003 : Database-per-Service](<docs/adr/0003 — Database-per-Service.md>)
 
 ## Démarrer
 
@@ -83,8 +83,8 @@ Java 17 · Spring Boot 3.4 (Web, Security, Data JPA, Validation, Actuator) · Po
 
 ## Projet lié
 
-[HubEats](https://github.com/omarbahtoure/HubEats) — back-office React/TypeScript de la plateforme. Le plan de migration du monolithe est conservé dans [docs/plan-migration.md](docs/plan-migration.md).
+[HubEats](https://github.com/omarbahtoure/HubEats) : back-office React/TypeScript de la plateforme. Le plan de migration du monolithe est conservé dans [docs/plan-migration.md](docs/plan-migration.md).
 
----
+## Auteur
 
-**Oumar Bah Touré** — Software & AI Engineer · [Portfolio](https://www.bahoumartoure.com) · [GitHub](https://github.com/omarbahtoure)
+**Oumar Bah Touré**, Software & AI Engineer : [Portfolio](https://www.bahoumartoure.com) · [GitHub](https://github.com/omarbahtoure)
